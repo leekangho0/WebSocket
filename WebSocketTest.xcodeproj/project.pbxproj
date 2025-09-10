@@ -1,0 +1,933 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B723F3932E66C60100CE290C /* AsyncWebSocket.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B723F38A2E66C60100CE290C /* AsyncWebSocket.framework */; };
+		B723F39D2E66C60100CE290C /* AsyncWebSocket.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B723F38A2E66C60100CE290C /* AsyncWebSocket.framework */; };
+		B723F39E2E66C60100CE290C /* AsyncWebSocket.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = B723F38A2E66C60100CE290C /* AsyncWebSocket.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		D514A6632E721BC00036EDAE /* AsyncAlgorithms in Frameworks */ = {isa = PBXBuildFile; productRef = D514A6622E721BC00036EDAE /* AsyncAlgorithms */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B723F3942E66C60100CE290C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B7B48FA72E597AED003754E7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B723F3892E66C60100CE290C;
+			remoteInfo = AsyncWebSocket;
+		};
+		B723F3962E66C60100CE290C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B7B48FA72E597AED003754E7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B7B48FAE2E597AED003754E7;
+			remoteInfo = WebSocketTest;
+		};
+		B723F39B2E66C60100CE290C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B7B48FA72E597AED003754E7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B723F3892E66C60100CE290C;
+			remoteInfo = AsyncWebSocket;
+		};
+		B7B48FBD2E597AEF003754E7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B7B48FA72E597AED003754E7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B7B48FAE2E597AED003754E7;
+			remoteInfo = WebSocketTest;
+		};
+		B7B48FC72E597AEF003754E7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B7B48FA72E597AED003754E7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B7B48FAE2E597AED003754E7;
+			remoteInfo = WebSocketTest;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		B723F39F2E66C60100CE290C /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				B723F39E2E66C60100CE290C /* AsyncWebSocket.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		B723F38A2E66C60100CE290C /* AsyncWebSocket.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = AsyncWebSocket.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		B723F3922E66C60100CE290C /* AsyncWebSocketTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AsyncWebSocketTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B7B48FAF2E597AED003754E7 /* WebSocketTest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WebSocketTest.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B7B48FBC2E597AEF003754E7 /* WebSocketTestTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WebSocketTestTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B7B48FC62E597AEF003754E7 /* WebSocketTestUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WebSocketTestUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		B723F3A62E66D05D00CE290C /* Exceptions for "AsyncWebSocket" folder in "WebSocketTest" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				BaseWebSocket.swift,
+				Reconnector.swift,
+				"SocketEngine + State.swift",
+				WebSocketProxy.swift,
+			);
+			target = B7B48FAE2E597AED003754E7 /* WebSocketTest */;
+		};
+		B723F3A72E66D05D00CE290C /* Exceptions for "AsyncWebSocket" folder in "AsyncWebSocket" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				BaseWebSocket.swift,
+				Reconnector.swift,
+				"SocketEngine + State.swift",
+				WebSocketProxy.swift,
+			);
+			target = B723F3892E66C60100CE290C /* AsyncWebSocket */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		B723F38B2E66C60100CE290C /* AsyncWebSocket */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				B723F3A62E66D05D00CE290C /* Exceptions for "AsyncWebSocket" folder in "WebSocketTest" target */,
+				B723F3A72E66D05D00CE290C /* Exceptions for "AsyncWebSocket" folder in "AsyncWebSocket" target */,
+			);
+			path = AsyncWebSocket;
+			sourceTree = "<group>";
+		};
+		B723F3982E66C60100CE290C /* AsyncWebSocketTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = AsyncWebSocketTests;
+			sourceTree = "<group>";
+		};
+		B7B48FB12E597AED003754E7 /* WebSocketTest */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = WebSocketTest;
+			sourceTree = "<group>";
+		};
+		B7B48FBF2E597AEF003754E7 /* WebSocketTestTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = WebSocketTestTests;
+			sourceTree = "<group>";
+		};
+		B7B48FC92E597AEF003754E7 /* WebSocketTestUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = WebSocketTestUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B723F3872E66C60100CE290C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B723F38F2E66C60100CE290C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B723F3932E66C60100CE290C /* AsyncWebSocket.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B7B48FAC2E597AED003754E7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B723F39D2E66C60100CE290C /* AsyncWebSocket.framework in Frameworks */,
+				D514A6632E721BC00036EDAE /* AsyncAlgorithms in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B7B48FB92E597AEF003754E7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B7B48FC32E597AEF003754E7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B7B48FA62E597AED003754E7 = {
+			isa = PBXGroup;
+			children = (
+				B7B48FB12E597AED003754E7 /* WebSocketTest */,
+				B7B48FBF2E597AEF003754E7 /* WebSocketTestTests */,
+				B7B48FC92E597AEF003754E7 /* WebSocketTestUITests */,
+				B723F38B2E66C60100CE290C /* AsyncWebSocket */,
+				B723F3982E66C60100CE290C /* AsyncWebSocketTests */,
+				D514A6612E721BC00036EDAE /* Frameworks */,
+				B7B48FB02E597AED003754E7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B7B48FB02E597AED003754E7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B7B48FAF2E597AED003754E7 /* WebSocketTest.app */,
+				B7B48FBC2E597AEF003754E7 /* WebSocketTestTests.xctest */,
+				B7B48FC62E597AEF003754E7 /* WebSocketTestUITests.xctest */,
+				B723F38A2E66C60100CE290C /* AsyncWebSocket.framework */,
+				B723F3922E66C60100CE290C /* AsyncWebSocketTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D514A6612E721BC00036EDAE /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		B723F3852E66C60100CE290C /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		B723F3892E66C60100CE290C /* AsyncWebSocket */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B723F3A42E66C60100CE290C /* Build configuration list for PBXNativeTarget "AsyncWebSocket" */;
+			buildPhases = (
+				B723F3852E66C60100CE290C /* Headers */,
+				B723F3862E66C60100CE290C /* Sources */,
+				B723F3872E66C60100CE290C /* Frameworks */,
+				B723F3882E66C60100CE290C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				B723F38B2E66C60100CE290C /* AsyncWebSocket */,
+			);
+			name = AsyncWebSocket;
+			packageProductDependencies = (
+			);
+			productName = AsyncWebSocket;
+			productReference = B723F38A2E66C60100CE290C /* AsyncWebSocket.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		B723F3912E66C60100CE290C /* AsyncWebSocketTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B723F3A52E66C60100CE290C /* Build configuration list for PBXNativeTarget "AsyncWebSocketTests" */;
+			buildPhases = (
+				B723F38E2E66C60100CE290C /* Sources */,
+				B723F38F2E66C60100CE290C /* Frameworks */,
+				B723F3902E66C60100CE290C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B723F3952E66C60100CE290C /* PBXTargetDependency */,
+				B723F3972E66C60100CE290C /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B723F3982E66C60100CE290C /* AsyncWebSocketTests */,
+			);
+			name = AsyncWebSocketTests;
+			packageProductDependencies = (
+			);
+			productName = AsyncWebSocketTests;
+			productReference = B723F3922E66C60100CE290C /* AsyncWebSocketTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		B7B48FAE2E597AED003754E7 /* WebSocketTest */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B7B48FD02E597AEF003754E7 /* Build configuration list for PBXNativeTarget "WebSocketTest" */;
+			buildPhases = (
+				B7B48FAB2E597AED003754E7 /* Sources */,
+				B7B48FAC2E597AED003754E7 /* Frameworks */,
+				B7B48FAD2E597AED003754E7 /* Resources */,
+				B723F39F2E66C60100CE290C /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B723F39C2E66C60100CE290C /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B7B48FB12E597AED003754E7 /* WebSocketTest */,
+			);
+			name = WebSocketTest;
+			packageProductDependencies = (
+				D514A6622E721BC00036EDAE /* AsyncAlgorithms */,
+			);
+			productName = WebSocketTest;
+			productReference = B7B48FAF2E597AED003754E7 /* WebSocketTest.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B7B48FBB2E597AEF003754E7 /* WebSocketTestTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B7B48FD32E597AEF003754E7 /* Build configuration list for PBXNativeTarget "WebSocketTestTests" */;
+			buildPhases = (
+				B7B48FB82E597AEF003754E7 /* Sources */,
+				B7B48FB92E597AEF003754E7 /* Frameworks */,
+				B7B48FBA2E597AEF003754E7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B7B48FBE2E597AEF003754E7 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B7B48FBF2E597AEF003754E7 /* WebSocketTestTests */,
+			);
+			name = WebSocketTestTests;
+			packageProductDependencies = (
+			);
+			productName = WebSocketTestTests;
+			productReference = B7B48FBC2E597AEF003754E7 /* WebSocketTestTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		B7B48FC52E597AEF003754E7 /* WebSocketTestUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B7B48FD62E597AEF003754E7 /* Build configuration list for PBXNativeTarget "WebSocketTestUITests" */;
+			buildPhases = (
+				B7B48FC22E597AEF003754E7 /* Sources */,
+				B7B48FC32E597AEF003754E7 /* Frameworks */,
+				B7B48FC42E597AEF003754E7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B7B48FC82E597AEF003754E7 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B7B48FC92E597AEF003754E7 /* WebSocketTestUITests */,
+			);
+			name = WebSocketTestUITests;
+			packageProductDependencies = (
+			);
+			productName = WebSocketTestUITests;
+			productReference = B7B48FC62E597AEF003754E7 /* WebSocketTestUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B7B48FA72E597AED003754E7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					B723F3892E66C60100CE290C = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					B723F3912E66C60100CE290C = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = B7B48FAE2E597AED003754E7;
+					};
+					B7B48FAE2E597AED003754E7 = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					B7B48FBB2E597AEF003754E7 = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = B7B48FAE2E597AED003754E7;
+					};
+					B7B48FC52E597AEF003754E7 = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = B7B48FAE2E597AED003754E7;
+					};
+				};
+			};
+			buildConfigurationList = B7B48FAA2E597AED003754E7 /* Build configuration list for PBXProject "WebSocketTest" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B7B48FA62E597AED003754E7;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				D514A65C2E7218950036EDAE /* XCRemoteSwiftPackageReference "swift-async-algorithms" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B7B48FB02E597AED003754E7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B7B48FAE2E597AED003754E7 /* WebSocketTest */,
+				B7B48FBB2E597AEF003754E7 /* WebSocketTestTests */,
+				B7B48FC52E597AEF003754E7 /* WebSocketTestUITests */,
+				B723F3892E66C60100CE290C /* AsyncWebSocket */,
+				B723F3912E66C60100CE290C /* AsyncWebSocketTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B723F3882E66C60100CE290C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B723F3902E66C60100CE290C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B7B48FAD2E597AED003754E7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B7B48FBA2E597AEF003754E7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B7B48FC42E597AEF003754E7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B723F3862E66C60100CE290C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B723F38E2E66C60100CE290C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B7B48FAB2E597AED003754E7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B7B48FB82E597AEF003754E7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B7B48FC22E597AEF003754E7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B723F3952E66C60100CE290C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B723F3892E66C60100CE290C /* AsyncWebSocket */;
+			targetProxy = B723F3942E66C60100CE290C /* PBXContainerItemProxy */;
+		};
+		B723F3972E66C60100CE290C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B7B48FAE2E597AED003754E7 /* WebSocketTest */;
+			targetProxy = B723F3962E66C60100CE290C /* PBXContainerItemProxy */;
+		};
+		B723F39C2E66C60100CE290C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B723F3892E66C60100CE290C /* AsyncWebSocket */;
+			targetProxy = B723F39B2E66C60100CE290C /* PBXContainerItemProxy */;
+		};
+		B7B48FBE2E597AEF003754E7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B7B48FAE2E597AED003754E7 /* WebSocketTest */;
+			targetProxy = B7B48FBD2E597AEF003754E7 /* PBXContainerItemProxy */;
+		};
+		B7B48FC82E597AEF003754E7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B7B48FAE2E597AED003754E7 /* WebSocketTest */;
+			targetProxy = B7B48FC72E597AEF003754E7 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		B723F3A02E66C60100CE290C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SJDR485DTV;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 17;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
+				PRODUCT_BUNDLE_IDENTIFIER = com.kangho.AsyncWebSocket;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_INSTALL_MODULE = YES;
+				SWIFT_INSTALL_OBJC_HEADER = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		B723F3A12E66C60100CE290C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SJDR485DTV;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 17;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
+				PRODUCT_BUNDLE_IDENTIFIER = com.kangho.AsyncWebSocket;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_INSTALL_MODULE = YES;
+				SWIFT_INSTALL_OBJC_HEADER = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		B723F3A22E66C60100CE290C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SJDR485DTV;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kangho.AsyncWebSocketTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WebSocketTest.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WebSocketTest";
+			};
+			name = Debug;
+		};
+		B723F3A32E66C60100CE290C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SJDR485DTV;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kangho.AsyncWebSocketTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WebSocketTest.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WebSocketTest";
+			};
+			name = Release;
+		};
+		B7B48FCE2E597AEF003754E7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = SJDR485DTV;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B7B48FCF2E597AEF003754E7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = SJDR485DTV;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B7B48FD12E597AEF003754E7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SJDR485DTV;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kangho.WebSocketTest;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B7B48FD22E597AEF003754E7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SJDR485DTV;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kangho.WebSocketTest;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B7B48FD42E597AEF003754E7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SJDR485DTV;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kangho.WebSocketTestTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WebSocketTest.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WebSocketTest";
+			};
+			name = Debug;
+		};
+		B7B48FD52E597AEF003754E7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SJDR485DTV;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kangho.WebSocketTestTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WebSocketTest.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WebSocketTest";
+			};
+			name = Release;
+		};
+		B7B48FD72E597AEF003754E7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SJDR485DTV;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kangho.WebSocketTestUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = WebSocketTest;
+			};
+			name = Debug;
+		};
+		B7B48FD82E597AEF003754E7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SJDR485DTV;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kangho.WebSocketTestUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = WebSocketTest;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B723F3A42E66C60100CE290C /* Build configuration list for PBXNativeTarget "AsyncWebSocket" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B723F3A02E66C60100CE290C /* Debug */,
+				B723F3A12E66C60100CE290C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B723F3A52E66C60100CE290C /* Build configuration list for PBXNativeTarget "AsyncWebSocketTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B723F3A22E66C60100CE290C /* Debug */,
+				B723F3A32E66C60100CE290C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B7B48FAA2E597AED003754E7 /* Build configuration list for PBXProject "WebSocketTest" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B7B48FCE2E597AEF003754E7 /* Debug */,
+				B7B48FCF2E597AEF003754E7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B7B48FD02E597AEF003754E7 /* Build configuration list for PBXNativeTarget "WebSocketTest" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B7B48FD12E597AEF003754E7 /* Debug */,
+				B7B48FD22E597AEF003754E7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B7B48FD32E597AEF003754E7 /* Build configuration list for PBXNativeTarget "WebSocketTestTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B7B48FD42E597AEF003754E7 /* Debug */,
+				B7B48FD52E597AEF003754E7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B7B48FD62E597AEF003754E7 /* Build configuration list for PBXNativeTarget "WebSocketTestUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B7B48FD72E597AEF003754E7 /* Debug */,
+				B7B48FD82E597AEF003754E7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		D514A65C2E7218950036EDAE /* XCRemoteSwiftPackageReference "swift-async-algorithms" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/apple/swift-async-algorithms.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.4;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		D514A6622E721BC00036EDAE /* AsyncAlgorithms */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D514A65C2E7218950036EDAE /* XCRemoteSwiftPackageReference "swift-async-algorithms" */;
+			productName = AsyncAlgorithms;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = B7B48FA72E597AED003754E7 /* Project object */;
+}
